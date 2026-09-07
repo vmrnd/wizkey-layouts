@@ -7,7 +7,13 @@
     <title>Wizkey Layouts</title>
   </head>
   <body>
-    <div id="app"></div>
+    <main id="app">
+      <button id="midi" type="button">Enable MIDI</button>
+      <p id="note" aria-live="polite">–</p>
+      <div id="stage">
+        <div id="piano"></div>
+      </div>
+    </main>
     <script type="module" src="/src/main.ts"></script>
   </body>
 </html>
