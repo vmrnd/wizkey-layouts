@@ -10,8 +10,12 @@
     <main id="app">
       <button id="midi" type="button">Enable MIDI</button>
       <p id="note" aria-live="polite">–</p>
-      <div id="stage">
+      <div id="positions" aria-label="CAGED position"></div>
+      <div class="panel">
         <div id="piano"></div>
+      </div>
+      <div class="panel">
+        <div id="fretboard"></div>
       </div>
     </main>
     <script type="module" src="/src/main.ts"></script>
